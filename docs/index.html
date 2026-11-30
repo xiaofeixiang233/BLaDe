@@ -397,7 +397,7 @@ footer{border-top:1px solid var(--line);padding-block:26px 40px;color:var(--mute
 
 <div class="nav"><div class="wrap">
   <a class="brand" href="#top">BLaDe</a>
-  <nav><a href="#replays">Replays</a><a href="#method">Method</a><a href="#results">Results</a></nav>
+  <nav><a href="#replays">Replays</a><a href="#method">Method</a><a href="#results">Results</a><a href="#cite">Cite</a></nav>
 </div></div>
 
 <script>try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&location.hash!=='#static'){document.documentElement.classList.add('intro-pending');setTimeout(function(){document.documentElement.classList.remove('intro-pending')},20000)}}catch(e){}</script>
@@ -416,6 +416,7 @@ footer{border-top:1px solid var(--line);padding-block:26px 40px;color:var(--mute
     <p class="affil rv" style="--d:1.1s">The University of Texas at Austin · <sup>*</sup>equal contribution · <sup>†</sup>corresponding author</p>
     <div class="cta rv" style="--d:1.35s">
       <a class="btn pri" href="blade-paper.pdf" target="_blank" rel="noopener">Paper (PDF)</a>
+      <a class="btn" href="https://arxiv.org/abs/2611.35411" target="_blank" rel="noopener">arXiv</a>
       <a class="btn" href="https://github.com/xiaofeixiang233/BLaDe" target="_blank" rel="noopener">Code</a>
       <a class="btn" href="#replays">Watch the replays ↓</a>
     </div>
@@ -526,6 +527,16 @@ footer{border-top:1px solid var(--line);padding-block:26px 40px;color:var(--mute
       <div class="card panel wide"><h4>Guidance weight</h4><div class="cap">d3 on fixed subsets, success (%) vs w. The best weight differs by game; w = 2 is near the top in all three.</div><div class="minis" id="wCharts"></div></div>
     </div>
   </div>
+</div></section>
+<section id="cite"><div class="wrap cite">
+  <div><div class="eyebrow">Reference</div><h2 style="margin-top:12px">Cite BLaDe</h2><p style="color:var(--ink2);margin-top:12px">Preprint, <a href="https://arxiv.org/abs/2611.35411" target="_blank" rel="noopener">arXiv:2611.35411</a>, November 2026.</p></div>
+  <div><pre id="bib">@article{huang2026blade,
+  title   = {Bayesian Language Decision: Looking Back and Planning Ahead},
+  author  = {Huang, Haicheng and Lin, Lang and Liu, Xinyang and Wang, Yanbo
+             and Chen, Tianyu and An, Ruyi and Zhou, Mingyuan},
+  journal = {arXiv preprint arXiv:2611.35411},
+  year    = {2026}
+}</pre><button class="btn copy" id="copyBib" type="button">Copy BibTeX</button></div>
 </div></section>
 <footer><div class="wrap">BLaDe · Bayesian Language Decision · The University of Texas at Austin. Result figures are from the manuscript; replays and the ALFWorld task-level view are computed from the released episode logs.</div></footer>
 <div id="tip" hidden></div>
@@ -1122,5 +1133,15 @@ window.MathJax = { svg: { fontCache: 'none' }, options: { enableMenu: false }, s
   sc.src = 'https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg-full.min.js'; document.head.appendChild(sc); })();
 </script>
 
+
+<script>
+(function(){ var b=document.getElementById('copyBib'), pre=document.getElementById('bib'); if(!b||!pre) return;
+  b.addEventListener('click', function(){
+    function done(){ b.textContent='Copied'; setTimeout(function(){ b.textContent='Copy BibTeX'; },1600); }
+    function sel(){ var r=document.createRange(); r.selectNodeContents(pre); var s=getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent='Selected, press Ctrl/\u2318+C'; }
+    try { navigator.clipboard.writeText(pre.textContent).then(done, sel); } catch(e){ sel(); }
+  });
+})();
+</script>
 </body>
 </html>

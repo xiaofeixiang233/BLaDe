@@ -2,7 +2,7 @@
 
 Code and experiment records for **"Bayesian Language Decision: Looking Back and Planning Ahead"**.
 
-[Paper (PDF, download)](docs/blade-paper.pdf?raw=true) · [Project page](https://xiaofeixiang233.github.io/BLaDe/)
+[arXiv](https://arxiv.org/abs/2611.35411) · [Paper (PDF, download)](docs/blade-paper.pdf?raw=true) · [Project page](https://xiaofeixiang233.github.io/BLaDe/)
 
 BLaDe is a training-free way to pair a fast System I actor with a slow System II planner.
 One frozen actor is queried under three contexts and the answers are combined with a single weight `w`:
@@ -154,6 +154,17 @@ Outputs (under `outputs/<plan>/`):
 [`results/`](results/README.md) holds the result tables, frozen case manifests, per-step
 episode logs and planner targets behind Tables 1, 2 and 4 and the History / Joint comparison.
 Raw request ledgers and machine logs are not included.
+
+## Citation
+
+```bibtex
+@article{huang2026blade,
+  title   = {Bayesian Language Decision: Looking Back and Planning Ahead},
+  author  = {Huang, Haicheng and Lin, Lang and Liu, Xinyang and Wang, Yanbo and Chen, Tianyu and An, Ruyi and Zhou, Mingyuan},
+  journal = {arXiv preprint arXiv:2611.35411},
+  year    = {2026}
+}
+```
 
 ## License
 
